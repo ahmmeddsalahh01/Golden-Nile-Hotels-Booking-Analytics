@@ -43,7 +43,7 @@ The data is generated practice data. Figures below are the values displayed in t
 - The Guests page displays **400 unique guests**. Emily Müller is the top guest by realized revenue in the chart at about **12K**. Silver-tier guests account for the largest shown share of revenue (**32.02%**).
 - On the Revenue and performance page, the room-type chart shows **3.46M total revenue**. Executive Suites are the largest room-type segment at **1.12M (32.29%)**. Nile View Grand has the highest hotel revenue in the chart at about **357K**, narrowly ahead of Marina Bay Resort at **356K**.
 - The revenue-per-available-room chart ranks Desert Rose Inn highest at approximately **3,348**.
-- **The headline metrics do not currently reconcile:** the workbook has 9,050 booking rows while the Home Page shows 9,000 bookings, and the Home Page shows 2.67M revenue while the room-type chart totals 3.46M. These figures may use different filters or measure definitions; verify them before drawing conclusions.
+
 
 ## Advanced Recommendations
 
