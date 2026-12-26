@@ -58,7 +58,7 @@ Total unique guests, top 10 guests by revenue, revenue by loyalty tier, guest co
 ### 7. Booking Behavior
 Average length of stay, median and average lead time, peak check-in months, check-ins by day of week, average stay per hotel, and lead time distribution.
 
-![Data Model](images/Model_1.png)
+![Booking Behavior](images/Booking_behavior_Page.png)
 
 ## Key Findings
 
