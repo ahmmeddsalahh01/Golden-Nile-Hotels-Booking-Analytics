@@ -28,32 +28,32 @@ An interactive Power BI dashboard that analyzes the booking performance of Golde
 ### 1. Landing Page
 A cover page with the dashboard title and navigation buttons to the other pages.
 
-![Landing Page](images/Model_1.png)
+![Landing Page](images/Landing_Page.png)
 
 ### 2. Home Page
 KPI cards for Total Bookings, Revenue, Lost Revenue, and Average Booking Value, plus the monthly revenue trend.
 
-![Home Page](images/Model_1.png)
+![Home Page](images/Home_Page.png)
 
 ### 3. Revenue and Performance
 Total revenue by hotel, room type, and city, and revenue per available room by hotel.
 
-![Revenue and Performance](images/Model_1.png)
+![Revenue and Performance](images/Revenue_and_performance_Page.png)
 
 ### 4. Cancellations and No-Shows
 Cancellation rate and no-show rate cards, cancellation rate by month, by booking lead time, and by channel.
 
-![Cancellations and No-Shows](images/Model_1.png)
+![Cancellations and No-Shows](images/Cancellations_and_no-shows_Page.png)
 
 ### 5. Channels and Payments
 Revenue, average booking value, and cancellation rate by booking channel, and average booking value by payment method.
 
-![Channels and Payments](images/Model_1.png)
+![Channels and Payments](images/Channels_and_payments_Page.png)
 
 ### 6. Guests
 Total unique guests, top 10 guests by revenue, revenue by loyalty tier, guest country versus preferred hotel city, and average spend per guest by country.
 
-![Guests](images/Model_1.png)
+![Guests](images/Guests_Page.png)
 
 ### 7. Booking Behavior
 Average length of stay, median and average lead time, peak check-in months, check-ins by day of week, average stay per hotel, and lead time distribution.
